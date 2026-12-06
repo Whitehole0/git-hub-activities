@@ -2,6 +2,8 @@
 
 A small command-line tool that looks up a GitHub user's recent public activity and prints a short summary in your terminal.
 
+Project brief: [GitHub User Activity](https://roadmap.sh/projects/github-user-activity)
+
 ## Requirements
 
 - Node.js 18 or newer (the script uses the built-in `fetch` API)
